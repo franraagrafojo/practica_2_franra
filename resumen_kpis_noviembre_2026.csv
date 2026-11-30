@@ -1,0 +1,17 @@
+KPI,valor,unidad
+Unidades totales producidas,=SUM(Datos!I2:I31),piezas
+Piezas buenas,=SUM(Datos!J2:J31),piezas
+Piezas a retrabajar,=SUM(Datos!K2:K31),piezas
+Piezas scrap,=SUM(Datos!L2:L31),piezas
+Minutos planificados,=SUM(Datos!E2:E31),minutos
+Minutos de parada,=SUM(Datos!F2:F31),minutos
+Disponibilidad,=(SUM(Datos!G2:G31)/SUM(Datos!E2:E31))*100,porcentaje
+Rendimiento,=(SUMPRODUCT(Datos!I2:I31,Datos!H2:H31)/(SUM(Datos!G2:G31)*60))*100,porcentaje
+Calidad,=(SUM(Datos!J2:J31)/SUM(Datos!I2:I31))*100,porcentaje
+OEE,=B8*B9*B10/10000,porcentaje
+First Pass Yield (piezas buenas / total),=(SUM(Datos!J2:J31)/SUM(Datos!I2:I31))*100,porcentaje
+Tasa de retrabajo,=(SUM(Datos!K2:K31)/SUM(Datos!I2:I31))*100,porcentaje
+Tasa de scrap,=(SUM(Datos!L2:L31)/SUM(Datos!I2:I31))*100,porcentaje
+Energía consumida,=SUM(Datos!T2:T31),kWh
+Incidencias registradas,=SUM(Datos!U2:U31),incidencias
+Cumplimiento de plan,=(SUM(Datos!I2:I31)/SUM(Datos!V2:V31))*100,porcentaje
